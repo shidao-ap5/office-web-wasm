@@ -1,0 +1,43 @@
+{
+  "name": "office-web-wasm",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "vue-tsc --noEmit",
+    "test": "vitest run",
+    "preview": "vite preview",
+    "pack:local": "vue-tsc -p tsconfig.lib.json && node scripts/pack.mjs"
+  },
+  "dependencies": {
+    "@docx-editor.dev/core": "2.45.1",
+    "@docx-editor.dev/i18n": "2.45.1",
+    "@docx-editor.dev/vue": "2.45.1",
+    "@element-plus/icons-vue": "2.3.2",
+    "@vue-office/docx": "1.6.3",
+    "@vue-office/excel": "1.7.14",
+    "@vue-office/pptx": "1.0.1",
+    "element-plus": "2.14.7",
+    "fflate": "0.8.4",
+    "html2canvas-pro": "2.6.6",
+    "jspdf": "4.2.1",
+    "lucide-vue-next": "0.577.0",
+    "ooxml-core": "2.19.0",
+    "ooxml-ui": "2.17.1",
+    "pptx-vue-viewer": "5.14.1",
+    "vue": "3.5.44",
+    "vue-demi": "0.14.10",
+    "vue-i18n": "11.4.16"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.5",
+    "@vitejs/plugin-vue": "^6.0.10",
+    "typescript": "^6.0.3",
+    "vite": "^8.3.5",
+    "vitest": "5.0.5",
+    "vue-tsc": "^3.3.13"
+  },
+  "packageManager": "pnpm@10.34.5"
+}
