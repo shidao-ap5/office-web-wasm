@@ -30,6 +30,6 @@ const editing = ref(false)
 - createDraftFile('docx', '新文档') 返回 Promise<File>，同样支持 xlsx、pptx。组件还导出 OfficeToolbar、PreviewControls、RibbonTabs 和 saveBlob。
 - 上传上限为 20 MB。预览额外检查压缩包大小、内部文件数量和外部引用。复杂排版、嵌入对象和动画可能发生变化，建议保留原件。没有接入旧版二进制格式转换、云端保存和多人同步。
 
-当前为本地测试包，尚未选定开源许可证或公开发布。
+当前为本地测试包，尚未公开发布。项目自有代码采用 MIT + NO CLAUDE（MITNC-1.0），完整条款见包内 LICENSE。第三方依赖遵循各自的许可证。
 
 点击顶部文件名可重命名导出副本。操作保留原文件格式，不会写回磁盘原件。

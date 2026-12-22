@@ -33,7 +33,9 @@ for (const kind of ['toolbar', 'editor']) {
   const dir = light ? 'types/toolbar' : 'types';
   await cp('.lib/' + dir, outDir + '/' + dir, { recursive: true });
   if (!light) await cp('docs/toolbar.md', outDir + '/toolbar.md');
+  await cp('LICENSE', outDir + '/LICENSE');
   const manifest = {
+    license: 'SEE LICENSE IN LICENSE',
     name: 'office-web-' + kind, version, type: 'module', types, main: './index.js',
     sideEffects: ['**/*.css'], peerDependencies: { vue: '^3.5.0' }, dependencies: deps,
     exports: { '.': { types, import: './index.js' }, './style.css': './style.css' },

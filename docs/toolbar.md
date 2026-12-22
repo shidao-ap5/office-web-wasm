@@ -48,6 +48,6 @@ const tabs = [{ id: 'home', label: '开始' }, { id: 'insert', label: '插入' }
 - RibbonTabs 接收 kind、label、tabs 和 active。每个选项提供 id、label 和可选的 disabled。select 返回 id。PPTX 还可传入 expanded 并监听 density 切换单双行。
 - saveBlob(blob, name) 触发浏览器下载。需要完整的排版和文档操作能力时，可安装 office-web-editor，它已经导出了上述组件。
 
-当前为本地测试包，尚未选定开源许可证或公开发布。
+当前为本地测试包，尚未公开发布。项目自有代码采用 MIT + NO CLAUDE（MITNC-1.0），完整条款见包内 LICENSE。第三方依赖遵循各自的许可证。
 
 编辑模式下传入 renamable 可启用名称按钮。宿主收到 rename 事件后通过 displayName 更新显示名称。
